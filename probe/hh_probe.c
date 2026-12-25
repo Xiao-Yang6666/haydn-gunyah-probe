@@ -74,7 +74,7 @@ static void hp_log_line(const char *fmt, ...)
 	va_end(args);
 	if (n < 0)
 		return;
-	if (n >= sizeof(buf))
+	if (n >= (int)sizeof(buf))
 		n = sizeof(buf) - 1;
 	buf[n] = '\0';
 
