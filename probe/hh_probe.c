@@ -28,6 +28,7 @@
 #include <linux/string.h>
 #include <linux/slab.h>
 #include <linux/version.h>
+#include <generated/utsrelease.h>
 #include <linux/haven/hcall.h>
 #include <linux/haven/hh_common.h>
 #include <linux/haven/hh_errno.h>
